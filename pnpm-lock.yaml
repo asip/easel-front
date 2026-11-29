@@ -49,11 +49,11 @@ importers:
         specifier: ^3.35.1
         version: 3.35.1(@floating-ui/dom@1.8.0)(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))(@tiptap/pm@3.35.1)(vue@3.6.0-rc.17(typescript@6.0.3))
       '@vesperjs/nuxt':
-        specifier: 0.17.0
-        version: 0.17.0(vue@3.6.0-rc.17(typescript@6.0.3))
+        specifier: 0.17.1
+        version: 0.17.1(vue@3.6.0-rc.17(typescript@6.0.3))
       '@vesperjs/shared':
-        specifier: 0.17.0
-        version: 0.17.0(@vue/reactivity@3.6.0-rc.17)
+        specifier: 0.17.1
+        version: 0.17.1(@vue/reactivity@3.6.0-rc.17)
       '@vue/reactivity':
         specifier: ^3.6.0-rc.17
         version: 3.6.0-rc.17
@@ -2866,13 +2866,13 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
-  '@vesperjs/nuxt@0.17.0':
-    resolution: {integrity: sha512-oUVemuka8jYHvrp1sP7gBM5wSE2gXEtLFHM80+EYNhfLcVGboiyL+ITsDeb8r3/hz/r9CKgGa2ZREiAsryEwvg==}
+  '@vesperjs/nuxt@0.17.1':
+    resolution: {integrity: sha512-jX9AhM1szqPZb/xlkXBCVXr8wlCGdBeUJZsAuDVLYueYtjXz8wB1Fypj3DS/8uGb9jVKrb9GHAviZKbc1wqvgQ==}
     peerDependencies:
       vue: ^3.6.0-rc.17
 
-  '@vesperjs/shared@0.17.0':
-    resolution: {integrity: sha512-Ggx9CtRhX7i1MjJwZHfQ6FVtSWABvsL4F59n2XTmPK3cYL4gpC90pB6h3eK4Vy3TXARLaEXGUfKHRMhzXqMuNQ==}
+  '@vesperjs/shared@0.17.1':
+    resolution: {integrity: sha512-DvYDh9EYsxkAsOIJcg4Ny86FHsYFRA4hYfrav0+o2+jIx3QhW/OX0qZeeslSt9XU1eMYiFWMC/o/ku0i1NRMlw==}
     peerDependencies:
       '@vue/reactivity': ^3.6.0-rc.17
 
@@ -9011,11 +9011,11 @@ snapshots:
       - rollup
       - supports-color
 
-  '@vesperjs/nuxt@0.17.0(vue@3.6.0-rc.17(typescript@6.0.3))':
+  '@vesperjs/nuxt@0.17.1(vue@3.6.0-rc.17(typescript@6.0.3))':
     dependencies:
       vue: 3.6.0-rc.17(typescript@6.0.3)
 
-  '@vesperjs/shared@0.17.0(@vue/reactivity@3.6.0-rc.17)':
+  '@vesperjs/shared@0.17.1(@vue/reactivity@3.6.0-rc.17)':
     dependencies:
       '@formkit/tempo': 1.6.0
       '@vue/reactivity': 3.6.0-rc.17
