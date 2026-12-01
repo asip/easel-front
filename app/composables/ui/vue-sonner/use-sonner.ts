@@ -1,6 +1,7 @@
 export const useSonner = function () {
   const { $toast } = useNuxtApp()
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+
+  // oxlint-disable-next-line no-explicit-any
   const toast = $toast as any
 
   interface SonnerOptions {

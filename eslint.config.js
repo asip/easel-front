@@ -1,6 +1,8 @@
 import withNuxt from './.nuxt/eslint.config.mjs'
+import oxlint from 'eslint-plugin-oxlint'
 
 export default withNuxt(
+  ...oxlint.configs['flat/recommended'],
   {
     rules: {},
   },
@@ -15,4 +17,5 @@ export default withNuxt(
       'vue/multi-word-component-names': 0,
     },
   },
+  ...oxlint.buildFromOxlintConfigFile('./.oxlintrc.json'),
 )

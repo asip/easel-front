@@ -3,8 +3,7 @@ import type { Frame } from '~/types'
 
 const model = defineModel<Frame[]>()
 
-// eslint-disable-next-line vue/require-default-prop
-const { from } = defineProps<{ from?: string }>()
+const { from = undefined } = defineProps<{ from?: string }>()
 
 const { init, close } = useImageGallery('.lb', { anchor: 'a.ps' })
 

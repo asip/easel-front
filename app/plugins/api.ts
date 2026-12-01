@@ -1,5 +1,4 @@
-// eslint-disable-next-line
-export default defineNuxtPlugin((nuxtApp) => {
+export default defineNuxtPlugin((_nuxtApp) => {
   const api = createFetch()
   return {
     provide: {

@@ -5,7 +5,7 @@ let glightbox: typeof GLightbox
 if (import.meta.client) glightbox = (await import('glightbox')).default
 
 // Type definitions for Glightbox 3.2.1
-// eslint-disable-next-line @typescript-eslint/no-namespace
+// oxlint-disable-next-line no-namespace
 declare namespace Glightbox {
   /**
    * Youtube iframe api
