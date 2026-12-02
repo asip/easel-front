@@ -1,3 +1,3 @@
-export { useCommentSchemas } from './use-comment-schemas'
-export { useFrameSchemas } from './use-frame-schemas'
-export { useAccountSchemas } from './use-account-schemas'
+export { useCommentSchemas } from './comment-schemas'
+export { useFrameSchemas } from './frame-schemas'
+export { useAccountSchemas } from './account-schemas'

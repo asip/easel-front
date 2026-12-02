@@ -1,1 +1,1 @@
-export { useGLightbox } from './use-g-lightbox'
+export { useGLightbox } from './g-lightbox'

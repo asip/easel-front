@@ -1,6 +1,6 @@
 import { required, minLength, maxLength, maxFileSize } from '@regle/rules'
 
-import { maxTagArrayLength, maxTagLength } from '~/lib/validation/rules'
+import { maxTagArrayLength, maxTagLength } from '~/lib/validation/regle/rules'
 
 export const useFrameSchemas = () => {
   const newFrameSchema = {

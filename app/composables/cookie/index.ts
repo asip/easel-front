@@ -1,2 +1,2 @@
-export { useTokenCookie } from './use-token-cookie'
-export { useRefCookie } from './use-ref-cookie'
+export { useTokenCookie } from './token-cookie'
+export { useRefCookie } from './ref-cookie'

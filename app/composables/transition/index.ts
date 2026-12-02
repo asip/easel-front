@@ -1,1 +1,1 @@
-export { useCommentTransition } from './use-comment-transition'
+export { useCommentTransition } from './comment-transition'

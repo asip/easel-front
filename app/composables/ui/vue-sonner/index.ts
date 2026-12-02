@@ -1,1 +1,1 @@
-export { useSonner } from './use-sonner'
+export { useSonner } from './sonner'

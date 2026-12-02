@@ -1,1 +1,1 @@
-export { usePhotoSwipe, type PsOptions } from './use-photo-swipe'
+export { usePhotoSwipe, type PsOptions } from './photo-swipe'

@@ -1,3 +1,3 @@
-export { useAccountFrameQuery } from './use-account-frame-query'
-export { useFrameQuery } from './use-frame-query'
-export { useUserFrameQuery } from './use-user-frame-query'
+export { useAccountFrameQuery } from './account-frame-query'
+export { useFrameQuery } from './frame-query'
+export { useUserFrameQuery } from './user-frame-query'

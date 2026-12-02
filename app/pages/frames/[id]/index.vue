@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { usePopover } from '~/composables/ui/use-popover'
+import { usePopover } from '~/composables/ui/popover'
 
 const { openModal } = useModal()
 const { openPopover, supported } = usePopover()
