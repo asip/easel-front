@@ -32,11 +32,11 @@ export const useUser = function () {
 
     clearFlash()
 
-    if (error) {
-      backendErrorInfo.value = error
-    } else if (userAttrs) {
+    if (error.value) {
+      backendErrorInfo.value = error.value
+    } else if (userAttrs.value) {
       // console.log(userAttrs)
-      setUser({ from: userAttrs })
+      setUser({ from: userAttrs.value })
     }
   }
 

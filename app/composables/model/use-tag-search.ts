@@ -25,14 +25,14 @@ export const useTagSearch = function () {
 
     clearFlash()
 
-    if (error) {
-      backendErrorInfo.value = error
+    if (error.value) {
+      backendErrorInfo.value = error.value
       list.value = []
-    } else if (data) {
-      const { tags } = data
+    } else if (data.value) {
+      const { tags } = data.value
       // console.log(frameList
       list.value = tags
-      accountToken.value = token
+      accountToken.value = token.value
     }
   }
 

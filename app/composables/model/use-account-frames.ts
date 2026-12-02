@@ -63,16 +63,16 @@ export const useAccountFrames = function () {
 
     clearFlash()
 
-    if (error) {
-      backendErrorInfo.value = error
+    if (error.value) {
+      backendErrorInfo.value = error.value
 
       throw createError({
-        status: error.status,
-        statusText: error.message,
+        status: error.value.status,
+        statusText: error.value.message,
         message: flash.value.alert,
       })
-    } else if (data) {
-      const { frames: frameRsList, meta } = data
+    } else if (data.value) {
+      const { frames: frameRsList, meta } = data.value
       // console.log(frameList)
       // console.log(meta)
 
@@ -88,7 +88,7 @@ export const useAccountFrames = function () {
         frameQuery.value.pages = meta.pagination.pages
         frameQuery.value.total = meta.pagination.count
       }
-      accountToken.value = token
+      accountToken.value = token.value
     }
   }
 

@@ -77,10 +77,10 @@ export const useFrameSearch = function () {
 
     clearFlash()
 
-    if (error) {
-      backendErrorInfo.value = error
-    } else if (data) {
-      const { frames: frameRsList, meta } = data
+    if (error.value) {
+      backendErrorInfo.value = error.value
+    } else if (data.value) {
+      const { frames: frameRsList, meta } = data.value
       // console.log(frameList)
 
       if (frameRsList) {
@@ -94,7 +94,7 @@ export const useFrameSearch = function () {
         frameQuery.value.pages = meta.pagination.pages
         frameQuery.value.total = meta.pagination.count
       }
-      accountToken.value = token
+      accountToken.value = token.value
     }
   }
 

@@ -20,14 +20,14 @@ export const useFollow = function () {
 
     // clearFlash()
 
-    if (error) {
+    if (error.value) {
       off.value = true
-      backendErrorInfo.value = error
-    } else if (data) {
-      const { following: followingValue } = data
+      backendErrorInfo.value = error.value
+    } else if (data.value) {
+      const { following: followingValue } = data.value
 
       if (followingValue != null && followingValue !== undefined) following.value = followingValue
-      accountToken.value = token
+      accountToken.value = token.value
     }
   }
 
@@ -42,10 +42,10 @@ export const useFollow = function () {
 
     clearFlash()
 
-    if (error) {
-      backendErrorInfo.value = error
+    if (error.value) {
+      backendErrorInfo.value = error.value
     } else {
-      accountToken.value = token
+      accountToken.value = token.value
     }
 
     following.value = true
@@ -62,10 +62,10 @@ export const useFollow = function () {
 
     clearFlash()
 
-    if (error) {
-      backendErrorInfo.value = error
+    if (error.value) {
+      backendErrorInfo.value = error.value
     } else {
-      accountToken.value = token
+      accountToken.value = token.value
     }
 
     following.value = false

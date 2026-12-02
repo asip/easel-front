@@ -39,10 +39,10 @@ export const useComments = function () {
 
     clearFlash()
 
-    if (error) {
-      backendErrorInfo.value = error
-    } else if (data) {
-      const { comments: commentList } = data
+    if (error.value) {
+      backendErrorInfo.value = error.value
+    } else if (data.value) {
+      const { comments: commentList } = data.value
       // console.log(commentList)
 
       if (commentList) {

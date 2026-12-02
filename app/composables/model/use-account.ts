@@ -183,9 +183,9 @@ export const useAccount = function () {
     clearFlash()
     clearExternalErrors()
 
-    if (error) backendErrorInfo.value = error
+    if (error.value) backendErrorInfo.value = error.value
 
-    processing.value = pending
+    processing.value = pending.value
   }
 
   const authenticate = async (): Promise<void> => {
@@ -204,12 +204,12 @@ export const useAccount = function () {
 
       clearFlash()
 
-      if (error) {
-        backendErrorInfo.value = error
-      } else if (userAttrs) {
+      if (error.value) {
+        backendErrorInfo.value = error.value
+      } else if (userAttrs.value) {
         // console.log(userAttrs)
-        setAccount({ from: userAttrs })
-        accountToken.value = token
+        setAccount({ from: userAttrs.value })
+        accountToken.value = token.value
       }
     }
   }
@@ -236,11 +236,11 @@ export const useAccount = function () {
     clearFlash()
     clearExternalErrors()
 
-    if (error) {
-      backendErrorInfo.value = error
-    } else if (userAttrs) {
-      setAccount({ from: userAttrs })
-      accountToken.value = token
+    if (error.value) {
+      backendErrorInfo.value = error.value
+    } else if (userAttrs.value) {
+      setAccount({ from: userAttrs.value })
+      accountToken.value = token.value
       // console.log(account.value)
     }
   }
@@ -264,11 +264,11 @@ export const useAccount = function () {
 
     clearFlash()
 
-    if (error) {
-      backendErrorInfo.value = error
-    } else if (userAttrs) {
-      setAccount({ from: userAttrs })
-      accessToken.value = token
+    if (error.value) {
+      backendErrorInfo.value = error.value
+    } else if (userAttrs.value) {
+      setAccount({ from: userAttrs.value })
+      accessToken.value = token.value
       // console.log(account.value)
     }
   }
@@ -304,14 +304,14 @@ export const useAccount = function () {
     clearFlash()
     clearExternalErrors()
 
-    if (error) {
-      backendErrorInfo.value = error
-    } else if (userAttrs) {
-      setAccount({ from: userAttrs })
-      accessToken.value = token
+    if (error.value) {
+      backendErrorInfo.value = error.value
+    } else if (userAttrs.value) {
+      setAccount({ from: userAttrs.value })
+      accessToken.value = token.value
     }
 
-    processing.value = pending
+    processing.value = pending.value
   }
 
   const updatePassword = async (): Promise<void> => {
@@ -345,14 +345,14 @@ export const useAccount = function () {
     clearFlash()
     clearExternalErrors()
 
-    if (error) {
-      backendErrorInfo.value = error
-    } else if (userAttrs) {
-      setAccount({ from: userAttrs })
-      accessToken.value = token
+    if (error.value) {
+      backendErrorInfo.value = error.value
+    } else if (userAttrs.value) {
+      setAccount({ from: userAttrs.value })
+      accessToken.value = token.value
     }
 
-    processing.value = pending
+    processing.value = pending.value
   }
 
   const logout = async (): Promise<void> => {
@@ -363,8 +363,8 @@ export const useAccount = function () {
 
     clearFlash()
 
-    if (error) {
-      backendErrorInfo.value = error
+    if (error.value) {
+      backendErrorInfo.value = error.value
     } else {
       clearAccount()
     }
@@ -384,13 +384,13 @@ export const useAccount = function () {
 
     clearFlash()
 
-    if (error) {
-      backendErrorInfo.value = error
-    } else if (userAttrs) {
+    if (error.value) {
+      backendErrorInfo.value = error.value
+    } else if (userAttrs.value) {
       clearAccount()
     }
 
-    processing.value = pending
+    processing.value = pending.value
   }
 
   return {

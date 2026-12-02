@@ -15,10 +15,10 @@ export const useFrame = function () {
   const { $i18n } = useNuxtApp()
   const { t } = $i18n as Composer
 
-  const { upDTL, downDTL } = useDatetime()
+  const { toDTL, fromDTL } = useDatetime()
   const { copy } = useEntity<Frame, FrameResource>()
 
-  const { upTZ, downTZ, formatWithTZ } = useTimeZone()
+  const { toClientTZ, toServerTZ, formatWithTZ } = useTimeZone()
   const { flash, clearFlash } = useFlash()
   const { loggedIn, accountToken, clearAccount } = useAccount()
 
@@ -75,10 +75,10 @@ export const useFrame = function () {
 
   const shootedAt = computed<string | null>({
     get() {
-      return upDTL(frame.value.shooted_at)
+      return toDTL(frame.value.shooted_at)
     },
     set(value: string | null) {
-      frame.value.shooted_at = downDTL(value)
+      frame.value.shooted_at = fromDTL(value)
     },
   })
 
@@ -87,7 +87,7 @@ export const useFrame = function () {
   })
 
   const upFrameTZ = (frame: Frame): void => {
-    frame.shooted_at = upTZ(frame.shooted_at)
+    frame.shooted_at = toClientTZ(frame.shooted_at)
     frame.created_at = formatWithTZ(frame.created_at, 'YYYY/MM/DD (ddd) HH:mm')
     frame.updated_at = formatWithTZ(frame.updated_at, 'YYYY/MM/DD (ddd) HH:mm')
   }
@@ -142,18 +142,18 @@ export const useFrame = function () {
 
     clearFlash()
 
-    if (error) {
-      backendErrorInfo.value = error
+    if (error.value) {
+      backendErrorInfo.value = error.value
 
       throw createError({
-        status: error.status,
-        statusText: error.message,
+        status: error.value.status,
+        statusText: error.value.message,
         message: flash.value.alert,
       })
-    } else if (frameAttrs) {
+    } else if (frameAttrs.value) {
       // console.log(frameAttrs)
-      setFrame({ from: frameAttrs })
-      accountToken.value = token
+      setFrame({ from: frameAttrs.value })
+      accountToken.value = token.value
     }
 
     return { refresh }
@@ -169,7 +169,8 @@ export const useFrame = function () {
     if (frame.value.tag_list) formData.append('frame[tag_list]', frame.value.tag_list.join(','))
     if (frame.value.comment) formData.append('frame[comment]', frame.value.comment)
     if (frame.value.creator_name) formData.append('frame[creator_name]', frame.value.creator_name)
-    if (frame.value.shooted_at) formData.append('frame[shooted_at]', downTZ(frame.value.shooted_at))
+    if (frame.value.shooted_at)
+      formData.append('frame[shooted_at]', toServerTZ(frame.value.shooted_at))
     if (frame.value.private) formData.append('frame[private]', frame.value.private.toString())
 
     // console.log(account.value.token)
@@ -188,14 +189,14 @@ export const useFrame = function () {
     clearFlash()
     clearExternalErrors()
 
-    if (error) {
-      backendErrorInfo.value = error
-    } else if (frameAttrs) {
-      frame.value.id = frameAttrs.id
-      accountToken.value = token
+    if (error.value) {
+      backendErrorInfo.value = error.value
+    } else if (frameAttrs.value) {
+      frame.value.id = frameAttrs.value.id
+      accountToken.value = token.value
     }
 
-    processing.value = pending
+    processing.value = pending.value
   }
 
   const updateFrame = async (): Promise<void> => {
@@ -207,7 +208,7 @@ export const useFrame = function () {
         tag_list: frame.value.tag_list.join(','),
         comment: frame.value.comment,
         creator_name: frame.value.creator_name,
-        shooted_at: downTZ(frame.value.shooted_at),
+        shooted_at: toServerTZ(frame.value.shooted_at),
         private: frame.value.private,
       },
     }
@@ -226,13 +227,13 @@ export const useFrame = function () {
     clearFlash()
     clearExternalErrors()
 
-    if (error) {
-      backendErrorInfo.value = error
+    if (error.value) {
+      backendErrorInfo.value = error.value
     } else {
-      accountToken.value = token
+      accountToken.value = token.value
     }
 
-    processing.value = pending
+    processing.value = pending.value
   }
 
   const deleteFrame = async (): Promise<void> => {
@@ -249,13 +250,13 @@ export const useFrame = function () {
 
     clearFlash()
 
-    if (error) {
-      backendErrorInfo.value = error
+    if (error.value) {
+      backendErrorInfo.value = error.value
     } else {
-      accountToken.value = token
+      accountToken.value = token.value
     }
 
-    processing.value = pending
+    processing.value = pending.value
   }
 
   return {

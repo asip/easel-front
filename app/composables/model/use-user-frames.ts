@@ -63,16 +63,16 @@ export const useUserFrames = function () {
 
     clearFlash()
 
-    if (error) {
-      backendErrorInfo.value = error
+    if (error.value) {
+      backendErrorInfo.value = error.value
 
       throw createError({
-        status: error.status,
-        statusText: error.message,
+        status: error.value.status,
+        statusText: error.value.message,
         message: flash.value.alert,
       })
-    } else if (data) {
-      const { frames: frameRsList, meta } = data
+    } else if (data.value) {
+      const { frames: frameRsList, meta } = data.value
       // console.log(frameList)
       // console.log(meta)
 

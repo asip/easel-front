@@ -96,15 +96,15 @@ export const useComment = function () {
     clearFlash()
     clearExternalErrors()
 
-    if (error) {
-      backendErrorInfo.value = error
+    if (error.value) {
+      backendErrorInfo.value = error.value
     } else {
-      accountToken.value = token
+      accountToken.value = token.value
     }
     /* else if (commentAttrs) {
     } */
 
-    processing.value = pending
+    processing.value = pending.value
   }
 
   const updateComment = async (): Promise<void> => {
@@ -133,14 +133,14 @@ export const useComment = function () {
     clearFlash()
     clearExternalErrors()
 
-    if (error) {
-      backendErrorInfo.value = error
-    } else if (commentAttrs) {
-      setComment({ from: commentAttrs })
-      accountToken.value = token
+    if (error.value) {
+      backendErrorInfo.value = error.value
+    } else if (commentAttrs.value) {
+      setComment({ from: commentAttrs.value })
+      accountToken.value = token.value
     }
 
-    processing.value = pending
+    processing.value = pending.value
   }
 
   const deleteComment = async (comment: Comment): Promise<void> => {
@@ -156,13 +156,13 @@ export const useComment = function () {
 
     clearFlash()
 
-    if (error) {
-      backendErrorInfo.value = error
+    if (error.value) {
+      backendErrorInfo.value = error.value
     } else {
-      accountToken.value = token
+      accountToken.value = token.value
     }
 
-    processing.value = pending
+    processing.value = pending.value
   }
 
   return {
