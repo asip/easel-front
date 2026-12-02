@@ -1,9 +1,5 @@
 import type GLightbox from 'glightbox'
 
-let glightbox: typeof GLightbox
-
-if (import.meta.client) glightbox = (await import('glightbox')).default
-
 // Type definitions for Glightbox 3.2.1
 // oxlint-disable-next-line no-namespace
 declare namespace Glightbox {
@@ -278,6 +274,10 @@ declare namespace Glightbox {
     plyr?: PlyrOptions
   }
 }
+
+let glightbox: typeof GLightbox
+
+if (import.meta.client) glightbox = (await import('glightbox')).default
 
 export const useGLightbox = function (selector: string | undefined, options?: Glightbox.Options) {
   let lightbox: ReturnType<typeof GLightbox> | null
