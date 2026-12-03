@@ -63,9 +63,15 @@ export const useComment = function () {
 
   const set404Alert = (): void => {
     if (backendErrorInfo.value.status == 404) {
-      if ((backendErrorInfo.value.error as BackendErrorResource).source == 'Frame') {
+      if (
+        backendErrorInfo.value.error &&
+        (backendErrorInfo.value.error as BackendErrorResource).source == 'Frame'
+      ) {
         flash.value.alert = t('backend.error.not_found', { source: t('misc.page') })
-      } else if ((backendErrorInfo.value.error as BackendErrorResource).source == 'Comment') {
+      } else if (
+        backendErrorInfo.value.error &&
+        (backendErrorInfo.value.error as BackendErrorResource).source == 'Comment'
+      ) {
         flash.value.alert = t('backend.error.not_found', {
           source: t('models.comment'),
         })

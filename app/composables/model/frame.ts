@@ -105,6 +105,7 @@ export const useFrame = function () {
   const set404Alert = (): void => {
     if (
       backendErrorInfo.value.status == 404 &&
+      backendErrorInfo.value.error &&
       (backendErrorInfo.value.error as BackendErrorResource).source == 'Frame'
     ) {
       flash.value.alert = t('backend.error.not_found', { source: t('misc.page') })
