@@ -12,7 +12,7 @@ let glightbox: typeof GLightbox | undefined = undefined
 if (import.meta.client) glightbox = (await import('glightbox')).default
 
 const options = {
-  gl: { func: glightbox, selector: '#image' },
+  gl: { init: glightbox, selector: '#image' },
 }
 
 const { init, close } = useLightbox(options)
