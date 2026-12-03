@@ -275,19 +275,26 @@ declare namespace Glightbox {
   }
 }
 
-let glightbox: typeof GLightbox
+type GLightboxInit = ReturnType<typeof GLightbox>
 
-if (import.meta.client) glightbox = (await import('glightbox')).default
-
-export const useGLightbox = function (selector: string | undefined, options?: Glightbox.Options) {
-  let lightbox: ReturnType<typeof GLightbox> | null
+export const useGLightbox = function ({
+  func,
+  selector,
+  options,
+}: {
+  // oxlint-disable-next-line no-unsafe-function-type
+  func?: typeof GLightbox
+  selector: string | undefined
+  options?: Glightbox.Options
+}) {
+  let lightbox: GLightboxInit | null
 
   const init = (): void => {
-    lightbox = glightbox({ ...options, selector })
+    if (func) lightbox = func({ ...options, selector })
   }
 
   const close = (): void => {
-    if (lightbox) lightbox.close()
+    lightbox?.close()
   }
 
   return { init, close }

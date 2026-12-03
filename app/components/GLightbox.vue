@@ -1,12 +1,18 @@
 <script lang="ts" setup>
+import GLightbox from 'glightbox'
+
 const { imgUrl, linkUrl, small } = defineProps<{
   imgUrl: string | undefined
   linkUrl: string | undefined
   small: boolean
 }>()
 
+let glightbox: typeof GLightbox | undefined = undefined
+
+if (import.meta.client) glightbox = (await import('glightbox')).default
+
 const options = {
-  gl: { selector: '#image' },
+  gl: { func: glightbox, selector: '#image' },
 }
 
 const { init, close } = useLightbox(options)
