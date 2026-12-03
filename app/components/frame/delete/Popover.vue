@@ -22,6 +22,7 @@ const onDeleteClick = async (): Promise<void> => {
 const redirect404 = async (): Promise<void> => {
   if (
     backendErrorInfo.value.status == 404 &&
+    backendErrorInfo.value.error &&
     (backendErrorInfo.value.error as BackendErrorResource).source == 'Frame'
   ) {
     await navigateTo('/')
