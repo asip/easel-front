@@ -1,8 +1,6 @@
 allowBuilds:
-  '@parcel/watcher': false
   esbuild: false
   unrs-resolver: false
-  vue-demi: false
 overrides:
   '@vue/compiler-core': ^3.6.0-rc.17
   '@vue/compiler-dom': ^3.6.0-rc.17
