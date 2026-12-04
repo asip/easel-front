@@ -7,9 +7,12 @@ const { imgUrl, linkUrl, small } = defineProps<{
   small: boolean
 }>()
 
+/*
 let glightbox: typeof GLightbox | undefined = undefined
 
 if (import.meta.client) glightbox = (await import('glightbox')).default
+*/
+const glightbox = (await import('glightbox')).default
 
 const options = {
   gl: { init: glightbox, selector: '#image' },
