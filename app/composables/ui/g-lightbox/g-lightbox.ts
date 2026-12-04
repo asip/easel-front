@@ -278,19 +278,19 @@ declare namespace Glightbox {
 type GLightboxInit = ReturnType<typeof GLightbox>
 
 export const useGLightbox = function ({
-  init: func,
+  factory,
   selector,
   options,
 }: {
   // oxlint-disable-next-line no-unsafe-function-type
-  init?: typeof GLightbox
+  factory?: typeof GLightbox
   selector: string | undefined
   options?: Glightbox.Options
 }) {
   let lightbox: GLightboxInit | null
 
   const init = (): void => {
-    if (func) lightbox = func({ ...options, selector })
+    if (factory) lightbox = factory({ ...options, selector })
   }
 
   const close = (): void => {

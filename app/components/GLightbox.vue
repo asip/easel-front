@@ -15,7 +15,7 @@ if (import.meta.client) glightbox = (await import('glightbox')).default
 const glightbox = (await import('glightbox')).default
 
 const options = {
-  gl: { init: glightbox, selector: '#image' },
+  gl: { factory: glightbox, selector: '#image' },
 }
 
 const { init, close } = useLightbox(options)
