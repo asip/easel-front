@@ -49,61 +49,63 @@ const onDeleteClick = (): void => {
 </script>
 
 <template>
-  <div>
-    <div class="flex justify-center">
-      <div class="card bg-base-100 shadow rounded-[20px] ml-2 mr-2 mt-2 mb-2 w-full sm:w-3/4">
-        <div class="relative">
-          <div class="flex justify-between items-center pl-4 pr-4 pt-1 pb-1">
-            <div class="flex gap-1 curspr-poineter z-0">
-              <span @click="onPageBack">
-                <i class="icon-circle-chevron-left text-accent hover:text-primary" />
-              </span>
-              <NuxtLink
-                v-if="loggedIn && frame?.user_id == account.id"
-                :to="`/frames/${frame?.id}/edit`"
-              >
-                <i class="icon-pencil text-accent hover:text-primary" />
-              </NuxtLink>
-              <!-- Button trigger modal -->
-              <button
-                v-if="loggedIn && frame?.user_id == account.id"
-                type="button"
-                class="btn-icon-local anchor-right-center"
-                @click="onDeleteClick"
-              >
-                <i class="icon-circle-x text-accent hover:text-primary" />
-              </button>
-            </div>
-            <div class="curspr-poineter z-0">
-              <NuxtLink class="link link-hover" @click="onUserNameClick">
-                {{ frame?.user_name }}
-              </NuxtLink>
+  <div class="grid grid-cols-1 md:grid-cols-2">
+    <div>
+      <div class="flex justify-center">
+        <div class="card bg-base-100 shadow rounded-[20px] ml-2 mr-2 mt-2 mb-2 w-full sm:w-3/4">
+          <div class="relative">
+            <div class="flex justify-between items-center pl-4 pr-4 pt-1 pb-1">
+              <div class="flex gap-1 curspr-poineter z-0">
+                <span @click="onPageBack">
+                  <i class="icon-circle-chevron-left text-accent hover:text-primary" />
+                </span>
+                <NuxtLink
+                  v-if="loggedIn && frame?.user_id == account.id"
+                  :to="`/frames/${frame?.id}/edit`"
+                >
+                  <i class="icon-pencil text-accent hover:text-primary" />
+                </NuxtLink>
+                <!-- Button trigger modal -->
+                <button
+                  v-if="loggedIn && frame?.user_id == account.id"
+                  type="button"
+                  class="btn-icon-local anchor-right-center"
+                  @click="onDeleteClick"
+                >
+                  <i class="icon-circle-x text-accent hover:text-primary" />
+                </button>
+              </div>
+              <div class="curspr-poineter z-0">
+                <NuxtLink class="link link-hover" @click="onUserNameClick">
+                  {{ frame?.user_name }}
+                </NuxtLink>
+              </div>
             </div>
           </div>
-        </div>
-        <div
-          class="absolute inset-0 bg-opacity-0 flex justify-center items-center z-10 pointer-events-none"
-        >
-          <NuxtLink
-            class="flex justify-center hover:text-primary link pt-1 pb-1 pointer-events-auto"
-            @click="onNameClick"
+          <div
+            class="absolute inset-0 bg-opacity-0 flex justify-center items-center z-10 pointer-events-none"
           >
-            {{ frame?.name }}
-          </NuxtLink>
+            <NuxtLink
+              class="flex justify-center hover:text-primary link pt-1 pb-1 pointer-events-auto"
+              @click="onNameClick"
+            >
+              {{ frame?.name }}
+            </NuxtLink>
+          </div>
         </div>
       </div>
-    </div>
-    <div class="flex justify-center">
-      <div class="card bg-base-100 shadow rounded-[20px] ml-2 mr-2 mb-2 w-full sm:w-3/4">
-        <div class="card-body">
-          <FrameDetail v-model="frame" />
+      <div class="flex justify-center">
+        <div class="card bg-base-100 shadow rounded-[20px] ml-2 mr-2 w-full sm:w-3/4">
+          <div class="card-body">
+            <FrameDetail v-model="frame" />
+          </div>
         </div>
       </div>
+      <ClientOnly>
+        <FrameDeletePopover v-if="supported" />
+        <FrameDeleteModal v-if="!supported" />
+      </ClientOnly>
     </div>
-    <ClientOnly>
-      <FrameDeletePopover v-if="supported" />
-      <FrameDeleteModal v-if="!supported" />
-    </ClientOnly>
     <FrameComments v-model="frame" />
   </div>
 </template>
