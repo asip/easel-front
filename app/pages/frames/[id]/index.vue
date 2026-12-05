@@ -49,7 +49,7 @@ const onDeleteClick = (): void => {
 </script>
 
 <template>
-  <div class="grid grid-cols-1 md:grid-cols-2">
+  <div class="grid grid-cols-1 md:grid-cols-2 h-[calc(100vh-5rem)] overflow-hidden">
     <div>
       <div class="flex justify-center">
         <div class="card bg-base-100 shadow rounded-[20px] ml-2 mr-2 mt-2 mb-2 w-full sm:w-3/4">
