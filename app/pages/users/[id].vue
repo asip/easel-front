@@ -48,7 +48,7 @@ const onUnfollowClick = async (): Promise<void> => {
 </script>
 
 <template>
-  <div>
+  <div class="flex flex-col h-[calc(100vh-5rem)] overflow-hidden">
     <div class="flex justify-center">
       <div class="card bg-base-100 shadow rounded-[20px] ml-2 mr-2 mt-2 mb-2 w-full sm:w-9/10">
         <div class="relative">
@@ -90,6 +90,8 @@ const onUnfollowClick = async (): Promise<void> => {
       </div>
     </div>
     <UserProfileModal v-model="user" />
-    <UserFrameList :user-id="userId" from="user_profile" />
+    <div class="overflow-x-auto">
+      <UserFrameList :user-id="userId" from="user_profile" />
+    </div>
   </div>
 </template>
