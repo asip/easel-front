@@ -1,6 +1,9 @@
 allowBuilds:
   esbuild: false
   unrs-resolver: false
+minimumReleaseAgeExclude:
+  - '@vesperjs/nuxt@0.18.1'
+  - '@vesperjs/shared@0.18.1'
 overrides:
   '@vue/compiler-core': ^3.6.0-rc.18
   '@vue/compiler-dom': ^3.6.0-rc.18
