@@ -15,7 +15,7 @@ const onPageBack = async (): Promise<void> => {
 </script>
 
 <template>
-  <div>
+  <div class="flex flex-col h-[calc(100vh-5rem)] overflow-hidden">
     <div class="flex justify-center">
       <div
         class="card bg-base-100 shadow rounded-[20px] pt-1 pb-1 ml-2 mr-2 mt-2 mb-2 w-full sm:w-9/10"
@@ -33,6 +33,8 @@ const onPageBack = async (): Promise<void> => {
         </div>
       </div>
     </div>
-    <AccountFrameList v-if="loggedIn" from="profile" />
+    <div class="overflow-x-auto">
+      <AccountFrameList v-if="loggedIn" from="profile" />
+    </div>
   </div>
 </template>
