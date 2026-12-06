@@ -76,9 +76,11 @@ const onDeleteClick = (): void => {
                 </button>
               </div>
               <div class="curspr-poineter z-0">
-                <NuxtLink class="link link-hover" @click="onUserNameClick">
-                  {{ frame?.user_name }}
-                </NuxtLink>
+                <span class="tooltip tooltip-left z-[9999]" :data-tip="frame.user_name">
+                  <NuxtLink class="avatar" @click="onUserNameClick">
+                    <i class="icon-circle-user text-accent hover:text-primary" />
+                  </NuxtLink>
+                </span>
               </div>
             </div>
           </div>
