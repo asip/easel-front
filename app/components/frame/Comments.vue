@@ -12,7 +12,7 @@ await getComments(frameId)
 </script>
 
 <template>
-  <div class="mt-2 overflow-x-auto">
+  <div class="mt-2 overflow-x-auto md:w-1/2">
     <FrameCommentList />
     <FrameCommentNewForm :frame-id="frameId" />
   </div>
