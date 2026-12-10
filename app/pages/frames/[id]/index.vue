@@ -52,7 +52,7 @@ const onDeleteClick = (): void => {
   <div class="flex flex-col md:flex-row h-[calc(100vh-5rem)] overflow-hidden">
     <div class="md:w-1/2 md:overflow-x-auto">
       <div class="flex justify-center">
-        <div class="card bg-base-100 shadow rounded-[20px] ml-2 mr-2 mt-2 mb-2 w-full sm:w-3/4">
+        <div class="card bg-base-100 shadow rounded-[20px] ml-2 mr-2 mt-2 mb-2 w-full sm:w-9/10">
           <div class="relative">
             <div class="flex justify-between items-center pl-4 pr-4 pt-1 pb-1">
               <div class="flex gap-1 curspr-poineter z-0">

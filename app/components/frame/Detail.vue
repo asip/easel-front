@@ -7,7 +7,7 @@ const frame = defineModel<Frame>()
 </script>
 
 <template>
-  <div class="card bg-base-100 shadow rounded-[20px] ml-2 mr-2 w-full sm:w-3/4">
+  <div class="card bg-base-100 shadow rounded-[20px] ml-2 mr-2 w-full sm:w-9/10">
     <div class="card-body">
       <div class="flex justify-center mb-1">
         <DisplayImage v-model="frame" :original="true" :photoswipe="true" />
