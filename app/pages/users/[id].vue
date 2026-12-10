@@ -78,7 +78,7 @@ const onUnfollowClick = async (): Promise<void> => {
             >
               <div class="flex gap-1 items-center">
                 <div class="avatar">
-                  <div class="w-5 h-5 rouded-full">
+                  <div class="w-5 h-5 rounded">
                     <img :src="`${user?.image_three_url}`" alt="" >
                   </div>
                 </div>
