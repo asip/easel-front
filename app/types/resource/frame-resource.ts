@@ -2,6 +2,7 @@ export interface FrameResource {
   id: number | undefined
   user_id: number | null | undefined
   user_name: string
+  user_image_url: string
   name: string
   tag_list: string[]
   comment: string
