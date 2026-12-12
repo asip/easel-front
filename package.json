@@ -68,8 +68,8 @@
     "vitest": "^5.1.2"
   },
   "peerDependencies": {
-    "@vue/reactivity": "^3.6.0-rc.18",
-    "@vue/server-renderer": "^3.6.0-rc.18",
-    "vue": "^3.6.0-rc.18"
+    "@vue/reactivity": "^3.6.0-rc.19",
+    "@vue/server-renderer": "^3.6.0-rc.19",
+    "vue": "^3.6.0-rc.19"
   }
 }

@@ -680,7 +680,7 @@
     {
       "files": [
         "app/pages/**/*.{js,ts,jsx,tsx,vue}",
-        "node_modules/.pnpm/@vesperjs+nuxt@0.17.1_vue@3.6.0-rc.18_typescript@6.0.3_/node_modules/@vesperjs/nuxt/app/pages/**/*.{js,ts,jsx,tsx,vue}"
+        "node_modules/.pnpm/@vesperjs+nuxt@0.17.1_vue@3.6.0-rc.19_typescript@6.0.3_/node_modules/@vesperjs/nuxt/app/pages/**/*.{js,ts,jsx,tsx,vue}"
       ],
       "rules": {
         "@nuxt/no-page-meta-runtime-values": "error"

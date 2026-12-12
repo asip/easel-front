@@ -2,11 +2,11 @@ allowBuilds:
   esbuild: false
   unrs-resolver: false
 overrides:
-  '@vue/compiler-core': ^3.6.0-rc.18
-  '@vue/compiler-dom': ^3.6.0-rc.18
-  '@vue/compiler-sfc': ^3.6.0-rc.18
-  '@vue/reactivity': ^3.6.0-rc.18
-  '@vue/runtime-core': ^3.6.0-rc.18
-  '@vue/runtime-dom': ^3.6.0-rc.18
-  '@vue/shared': ^3.6.0-rc.18
-  vue: ^3.6.0-rc.18
+  '@vue/compiler-core': ^3.6.0-rc.19
+  '@vue/compiler-dom': ^3.6.0-rc.19
+  '@vue/compiler-sfc': ^3.6.0-rc.19
+  '@vue/reactivity': ^3.6.0-rc.19
+  '@vue/runtime-core': ^3.6.0-rc.19
+  '@vue/runtime-dom': ^3.6.0-rc.19
+  '@vue/shared': ^3.6.0-rc.19
+  vue: ^3.6.0-rc.19
