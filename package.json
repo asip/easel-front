@@ -35,7 +35,6 @@
     "lucide-static": "^1.91.0",
     "photoswipe": "^5.4.4",
     "sanitize-html": "^2.18.2",
-    "vue-i18n": "^11.4.29",
     "vue-sonner": "^2.1.0",
     "vue3-google-signin": "^3.0.1"
   },
@@ -70,6 +69,7 @@
   "peerDependencies": {
     "@vue/reactivity": "^3.6.0-rc.19",
     "@vue/server-renderer": "^3.6.0-rc.19",
-    "vue": "^3.6.0-rc.19"
+    "vue": "^3.6.0-rc.19",
+    "vue-i18n": "^11.5.0"
   }
 }
