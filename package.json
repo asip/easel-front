@@ -32,7 +32,7 @@
     "@yaireo/tagify": "^4.39.0",
     "bowser": "2.15.1",
     "glightbox": "^3.3.1",
-    "lucide-static": "^1.91.0",
+    "lucide-static": "^1.92.0",
     "photoswipe": "^5.4.4",
     "sanitize-html": "^2.18.2",
     "vue-sonner": "^2.1.0",
@@ -54,22 +54,22 @@
     "baseline-browser-mapping": "^2.11.44",
     "daisyui": "^5.8.3",
     "eslint": "^10.17.0",
-    "eslint-plugin-oxlint": "^1.97.0",
+    "eslint-plugin-oxlint": "^1.98.0",
     "happy-dom": "^21.0.4",
     "markuplint": "^5.9.0",
     "nuxt": "^4.7.1",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "playwright-core": "^1.66.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "vite": "^8.4.2",
+    "vite": "^8.4.3",
     "vitest": "^5.1.2"
   },
   "peerDependencies": {
     "@vue/reactivity": "^3.6.0-rc.19",
     "@vue/server-renderer": "^3.6.0-rc.19",
     "vue": "^3.6.0-rc.19",
-    "vue-i18n": "^11.5.0"
+    "vue-i18n": "^11.5.1"
   }
 }
