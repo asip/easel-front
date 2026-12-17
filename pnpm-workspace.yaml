@@ -10,6 +10,6 @@ overrides:
   '@vue/runtime-dom': ^3.6.0-rc.19
   '@vue/shared': ^3.6.0-rc.19
   vue: ^3.6.0-rc.19
-  vue-i18n: ^11.5.1
-  '@intlify/message-compiler': ^11.5.1
-  '@intlify/shared': ^11.5.1
+  vue-i18n: ^11.5.2
+  '@intlify/message-compiler': ^11.5.2
+  '@intlify/shared': ^11.5.2
