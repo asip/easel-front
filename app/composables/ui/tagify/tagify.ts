@@ -52,10 +52,17 @@ export const useTagify = function (
 
     tagify = new Tagify(el.value, options)
 
-    events()
+    builtInEvents()
+    extensions(tagify)
   }
 
-  const events = (): void => {
+  let extensions: (tagify: Tagify) => void = () => undefined
+
+  const extend = (func: (tagify: Tagify) => void): void => {
+    extensions = func
+  }
+
+  const builtInEvents = (): void => {
     tagify?.on('input', (ev) => onInput(ev))
 
     tagify?.on('add', () => {
@@ -89,5 +96,5 @@ export const useTagify = function (
     tagify = null
   }
 
-  return { tags, init, close }
+  return { tags, init, extend, close }
 }
