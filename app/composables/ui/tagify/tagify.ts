@@ -52,10 +52,10 @@ export const useTagify = function (
 
     tagify = new Tagify(el.value, options)
 
-    eventCallbacks()
+    events()
   }
 
-  const eventCallbacks = (): void => {
+  const events = (): void => {
     tagify?.on('input', (ev) => onInput(ev))
 
     tagify?.on('add', () => {
