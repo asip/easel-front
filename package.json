@@ -32,7 +32,7 @@
     "@yaireo/tagify": "^4.39.0",
     "bowser": "2.15.1",
     "glightbox": "^3.3.1",
-    "lucide-static": "^1.94.0",
+    "lucide-static": "^1.95.0",
     "photoswipe": "^5.4.4",
     "sanitize-html": "^2.19.0",
     "vue-sonner": "^2.1.0",
@@ -41,7 +41,7 @@
   "devDependencies": {
     "@markuplint/vue-parser": "^5.11.0",
     "@markuplint/vue-spec": "^5.11.0",
-    "@nuxt/devtools": "^4.3.0",
+    "@nuxt/devtools": "^4.4.0",
     "@nuxt/eslint": "^1.17.0",
     "@nuxt/test-utils": "^4.5.0",
     "@nuxtjs/i18n": "^10.8.0",
