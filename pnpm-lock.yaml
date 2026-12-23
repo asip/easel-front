@@ -13,9 +13,9 @@ overrides:
   '@vue/runtime-dom': ^3.6.0-rc.20
   '@vue/shared': ^3.6.0-rc.20
   vue: ^3.6.0-rc.20
-  vue-i18n: ^11.5.2
-  '@intlify/message-compiler': ^11.5.2
-  '@intlify/shared': ^11.5.2
+  vue-i18n: ^11.5.3
+  '@intlify/message-compiler': ^11.5.3
+  '@intlify/shared': ^11.5.3
 
 importers:
 
@@ -88,7 +88,7 @@ importers:
         specifier: ^3.6.0-rc.20
         version: 3.6.0-rc.20(typescript@6.0.3)
       vue-i18n:
-        specifier: ^11.5.2
+        specifier: ^11.5.3
         version: 11.5.3(vue@3.6.0-rc.20(typescript@6.0.3))
       vue-sonner:
         specifier: ^2.1.0
@@ -835,7 +835,7 @@ packages:
       petite-vue-i18n: '*'
       vite: ^6.0.0 || ^7.0.0 || ^8.0.0
       vue: ^3.6.0-rc.20
-      vue-i18n: ^11.5.2
+      vue-i18n: ^11.5.3
     peerDependenciesMeta:
       petite-vue-i18n:
         optional: true
@@ -856,10 +856,10 @@ packages:
     resolution: {integrity: sha512-calkjTCplVhaJl1pJBWNH9q8ysPkA6YHHp8uUTqCZT9la5D5aDGqbkkSVzJy2N4Kc2amjZlrTq96hRVfoiFJMA==}
     engines: {node: '>= 22'}
     peerDependencies:
-      '@intlify/shared': ^11.5.2
+      '@intlify/shared': ^11.5.3
       '@vue/compiler-dom': ^3.6.0-rc.20
       vue: ^3.6.0-rc.20
-      vue-i18n: ^11.5.2
+      vue-i18n: ^11.5.3
     peerDependenciesMeta:
       '@intlify/shared':
         optional: true
