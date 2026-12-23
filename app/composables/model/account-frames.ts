@@ -9,7 +9,7 @@ import type {
 import { useAccountFrameQuery } from './query'
 
 export const useAccountFrames = function () {
-  const { queryApi } = useApi()
+  const { query } = useApi()
 
   const { create } = useEntity<Frame, FrameResource>()
 
@@ -56,7 +56,7 @@ export const useAccountFrames = function () {
       cache: options?.cache ?? true,
     }
 
-    const { token, data, error } = await queryApi<FramesResource, BackendErrorsResource>(
+    const { token, data, error } = await query<FramesResource, BackendErrorsResource>(
       '/account/frames',
       queryOptions,
     )

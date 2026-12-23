@@ -9,7 +9,7 @@ import type {
 import { useFrameQuery } from './query'
 
 export const useFrameSearch = function () {
-  const { queryApi } = useApi()
+  const { query } = useApi()
 
   const { create } = useEntity<Frame, FrameResource>()
 
@@ -35,7 +35,7 @@ export const useFrameSearch = function () {
     init: initFrameQuery,
     clear: clearFrameQuery,
     qItems,
-    query,
+    queryItems,
   } = useFrameQuery(currentPage)
 
   const makeFrame = ({ from, page }: { from: FrameResource; page: number }): Frame => {
@@ -59,7 +59,7 @@ export const useFrameSearch = function () {
     const url = ref('')
 
     const queryOptions: QueryApiOptions = {
-      query: query.value,
+      query: queryItems.value,
       cache: options?.cache ?? true,
     }
 
@@ -70,7 +70,7 @@ export const useFrameSearch = function () {
       url.value = '/frames'
     }
 
-    const { token, data, error } = await queryApi<FramesResource, BackendErrorsResource>(
+    const { token, data, error } = await query<FramesResource, BackendErrorsResource>(
       url.value,
       queryOptions,
     )
@@ -134,7 +134,7 @@ export const useFrameSearch = function () {
     prevPage,
     nextPage,
     frames,
-    query,
+    queryItems,
     qItems,
     minPage,
     maxPage,

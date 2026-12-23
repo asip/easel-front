@@ -52,7 +52,7 @@ export const useFrameQuery = function (currentPage: ComputedRef<number>) {
     return qItems
   })
 
-  const query = computed<QueryItems>(() => {
+  const queryItems = computed<QueryItems>(() => {
     const items = qItems.value
     const page = currentPage.value
     const query: QueryItems = {}
@@ -63,5 +63,5 @@ export const useFrameQuery = function (currentPage: ComputedRef<number>) {
     return query
   })
 
-  return { frameQuery, init, clear, qItems, query }
+  return { frameQuery, init, clear, qItems, queryItems }
 }

@@ -10,7 +10,7 @@ import type {
 } from '~/types'
 
 export const useFrame = function () {
-  const { queryApi, mutationApi } = useApi()
+  const { query, mutation } = useApi()
 
   const { $i18n } = useNuxtApp()
   const { t } = $i18n as Composer
@@ -26,6 +26,7 @@ export const useFrame = function () {
     id: 0,
     user_id: null,
     user_name: '',
+    user_image_url: '',
     name: '',
     tag_list: [],
     comment: '',
@@ -139,7 +140,7 @@ export const useFrame = function () {
       data: frameAttrs,
       error,
       refresh,
-    } = await queryApi<FrameResource, BackendErrorsResource>(url.value, queryOptions)
+    } = await query<FrameResource, BackendErrorsResource>(url.value, queryOptions)
 
     clearFlash()
 
@@ -181,7 +182,7 @@ export const useFrame = function () {
       data: frameAttrs,
       error,
       pending,
-    } = await mutationApi<FrameResource, BackendErrorsResource>('/frames/', {
+    } = await mutation<FrameResource, BackendErrorsResource>('/frames/', {
       method: 'post',
       body: formData,
       token: accountToken.value,
@@ -216,7 +217,7 @@ export const useFrame = function () {
 
     // console.log(account.value.token)
 
-    const { token, error, pending } = await mutationApi<FrameResource, BackendErrorsResource>(
+    const { token, error, pending } = await mutation<FrameResource, BackendErrorsResource>(
       `/frames/${frame.value.id}`,
       {
         method: 'put',
@@ -241,7 +242,7 @@ export const useFrame = function () {
     processing.value = true
     // console.log(frame.id)
 
-    const { token, error, pending } = await mutationApi<FrameResource, BackendErrorsResource>(
+    const { token, error, pending } = await mutation<FrameResource, BackendErrorsResource>(
       `/frames/${frame.value.id}`,
       {
         method: 'delete',

@@ -9,7 +9,7 @@ import type {
 import { useUserFrameQuery } from './query'
 
 export const useUserFrames = function () {
-  const { queryApi } = useApi()
+  const { query } = useApi()
   const { create } = useEntity<Frame, FrameResource>()
 
   const { flash, clearFlash } = useFlash()
@@ -56,7 +56,7 @@ export const useUserFrames = function () {
       cache: options?.cache ?? true,
     }
 
-    const { data, error } = await queryApi<FramesResource, BackendErrorsResource>(
+    const { data, error } = await query<FramesResource, BackendErrorsResource>(
       `/users/${userId}/frames`,
       queryOptions,
     )

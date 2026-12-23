@@ -52,11 +52,11 @@ importers:
         specifier: ^3.35.3
         version: 3.35.3(@floating-ui/dom@1.8.1)(@tiptap/core@3.35.3(@tiptap/pm@3.35.3))(@tiptap/pm@3.35.3)(vue@3.6.0-rc.20(typescript@6.0.3))
       '@vesperjs/nuxt':
-        specifier: 0.18.1
-        version: 0.18.1(vue@3.6.0-rc.20(typescript@6.0.3))
+        specifier: 0.19.0
+        version: 0.19.0(vue-i18n@11.5.3(vue@3.6.0-rc.20(typescript@6.0.3)))(vue@3.6.0-rc.20(typescript@6.0.3))
       '@vesperjs/shared':
-        specifier: 0.18.1
-        version: 0.18.1(@vue/reactivity@3.6.0-rc.20)
+        specifier: 0.19.0
+        version: 0.19.0(@vue/reactivity@3.6.0-rc.20)
       '@vue/reactivity':
         specifier: ^3.6.0-rc.20
         version: 3.6.0-rc.20
@@ -2826,13 +2826,14 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
-  '@vesperjs/nuxt@0.18.1':
-    resolution: {integrity: sha512-3fpr/0H17onGuBKOwoNjJ4XtWY3cY7Bkh2vSnOlGTNTAx8zmnwW9+htmahAV8abP7eIlMFOujLNm1ChNHi7sRg==}
+  '@vesperjs/nuxt@0.19.0':
+    resolution: {integrity: sha512-EBIW0hdH3fmbsaZVB7745IR6wa5iHbcWbSGNd0TqKXbDuMlOzQvMp4A4gs5zvTIxJ6l4orMyNA1haDRyWOthzw==}
     peerDependencies:
       vue: ^3.6.0-rc.20
+      vue-i18n: ^11.5.3
 
-  '@vesperjs/shared@0.18.1':
-    resolution: {integrity: sha512-Bq5w1yz60kBBpIaK3N2Qt9nwMgo034gWCvLAP0m6FEtF9NRNka+HmxqouH5ScuPImi4v/ZzIfvehomUW2274Gw==}
+  '@vesperjs/shared@0.19.0':
+    resolution: {integrity: sha512-ZGEdva5htyUit3CV9vnpxz6hoO8pV6R+sz4SQ46OiYkICmjp/7Ej0Kd2mGeomKDoup2/sGBxHlvBq+plD5kycA==}
     peerDependencies:
       '@vue/reactivity': ^3.6.0-rc.20
 
@@ -8952,11 +8953,12 @@ snapshots:
       - rollup
       - supports-color
 
-  '@vesperjs/nuxt@0.18.1(vue@3.6.0-rc.20(typescript@6.0.3))':
+  '@vesperjs/nuxt@0.19.0(vue-i18n@11.5.3(vue@3.6.0-rc.20(typescript@6.0.3)))(vue@3.6.0-rc.20(typescript@6.0.3))':
     dependencies:
       vue: 3.6.0-rc.20(typescript@6.0.3)
+      vue-i18n: 11.5.3(vue@3.6.0-rc.20(typescript@6.0.3))
 
-  '@vesperjs/shared@0.18.1(@vue/reactivity@3.6.0-rc.20)':
+  '@vesperjs/shared@0.19.0(@vue/reactivity@3.6.0-rc.20)':
     dependencies:
       '@formkit/tempo': 1.6.0
       '@vue/reactivity': 3.6.0-rc.20

@@ -7,7 +7,7 @@ const { openModal } = useModal()
 const { referers } = useReferer()
 const { user, getUser } = useUser()
 const { loggedIn, account } = useAccount()
-const { current, query } = useFrameSearch()
+const { current, queryItems } = useFrameSearch()
 const { flash, following, follow, unfollow, isFollowing } = useFollow()
 
 const { refItems } = useRefCookie()
@@ -25,7 +25,7 @@ provide('user', user)
 const onPageBack = async (): Promise<void> => {
   if (referers.value[route.path] == '/') {
     await current({ cache: false })
-    await navigateTo({ path: '/', query: query.value })
+    await navigateTo({ path: '/', query: queryItems.value })
   } else {
     refItems.value = {}
     await navigateTo(referers.value[route.path])

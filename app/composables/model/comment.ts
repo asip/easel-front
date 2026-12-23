@@ -9,7 +9,7 @@ import type {
 } from '~/types'
 
 export const useComment = function () {
-  const { mutationApi } = useApi()
+  const { mutation } = useApi()
 
   const { $i18n } = useNuxtApp()
   const { t } = $i18n as Composer
@@ -90,7 +90,7 @@ export const useComment = function () {
       },
     }
 
-    const { token, error, pending } = await mutationApi<CommentResource, BackendErrorsResource>(
+    const { token, error, pending } = await mutation<CommentResource, BackendErrorsResource>(
       `/frames/${comment.value.frame_id}/comments`,
       {
         method: 'post',
@@ -127,7 +127,7 @@ export const useComment = function () {
       data: commentAttrs,
       error,
       pending,
-    } = await mutationApi<CommentResource, BackendErrorsResource>(
+    } = await mutation<CommentResource, BackendErrorsResource>(
       `/frames/${comment.value.frame_id}/comments/${comment.value.id}`,
       {
         method: 'put',
@@ -152,7 +152,7 @@ export const useComment = function () {
   const deleteComment = async (comment: Comment): Promise<void> => {
     processing.value = true
 
-    const { token, error, pending } = await mutationApi<CommentResource, BackendErrorsResource>(
+    const { token, error, pending } = await mutation<CommentResource, BackendErrorsResource>(
       `/frames/${comment.frame_id}/comments/${comment.id}`,
       {
         method: 'delete',

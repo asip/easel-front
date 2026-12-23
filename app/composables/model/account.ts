@@ -7,7 +7,7 @@ interface LoginForm {
 }
 
 export const useAccount = function () {
-  const { queryApi, mutationApi } = useApi()
+  const { query, mutation } = useApi()
 
   const { empty2p, p2empty } = useTiptapUtil()
   const { copy } = useEntity<User, UserResource>()
@@ -175,7 +175,7 @@ export const useAccount = function () {
     formData.append('user[profile]', user.value.profile)
     formData.append('user[time_zone]', user.value.time_zone)
 
-    const { error, pending } = await mutationApi<UserResource, BackendErrorsResource>('/users/', {
+    const { error, pending } = await mutation<UserResource, BackendErrorsResource>('/users/', {
       method: 'post',
       body: formData,
     })
@@ -197,7 +197,7 @@ export const useAccount = function () {
         token,
         data: userAttrs,
         error,
-      } = await queryApi<UserResource, BackendErrorsResource>('/account/profile', {
+      } = await query<UserResource, BackendErrorsResource>('/account/profile', {
         token: accessToken.value,
         fresh: true,
       })
@@ -226,7 +226,7 @@ export const useAccount = function () {
       token,
       data: userAttrs,
       error,
-    } = await mutationApi<UserResource, BackendErrorsResource>('/sessions/', {
+    } = await mutation<UserResource, BackendErrorsResource>('/sessions/', {
       method: 'post',
       body: postData,
     })
@@ -255,7 +255,7 @@ export const useAccount = function () {
       token,
       data: userAttrs,
       error,
-    } = await mutationApi<UserResource, BackendErrorsResource>('/oauth/sessions/', {
+    } = await mutation<UserResource, BackendErrorsResource>('/oauth/sessions/', {
       method: 'post',
       body: postData,
     })
@@ -292,7 +292,7 @@ export const useAccount = function () {
       data: userAttrs,
       error,
       pending,
-    } = await mutationApi<UserResource, BackendErrorsResource>('/account/profile/', {
+    } = await mutation<UserResource, BackendErrorsResource>('/account/profile/', {
       method: 'put',
       body: formData,
       token: accessToken.value,
@@ -333,7 +333,7 @@ export const useAccount = function () {
       data: userAttrs,
       error,
       pending,
-    } = await mutationApi<UserResource, BackendErrorsResource>('/account/password/', {
+    } = await mutation<UserResource, BackendErrorsResource>('/account/password/', {
       method: 'put',
       body: formData,
       token: accessToken.value,
@@ -356,7 +356,7 @@ export const useAccount = function () {
   }
 
   const logout = async (): Promise<void> => {
-    const { error } = await mutationApi<UserResource, BackendErrorsResource>('/sessions/logout', {
+    const { error } = await mutation<UserResource, BackendErrorsResource>('/sessions/logout', {
       method: 'delete',
       token: accessToken.value,
     })
@@ -377,7 +377,7 @@ export const useAccount = function () {
       data: userAttrs,
       error,
       pending,
-    } = await mutationApi<UserResource, BackendErrorsResource>('/account', {
+    } = await mutation<UserResource, BackendErrorsResource>('/account', {
       method: 'delete',
       token: accessToken.value,
     })

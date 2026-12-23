@@ -1,7 +1,7 @@
 import type { FollowingResource, BackendErrorsResource } from '~/types'
 
 export const useFollow = function () {
-  const { queryApi, mutationApi } = useApi()
+  const { query, mutation } = useApi()
 
   const { flash, clearFlash } = useFlash()
   const { accountToken, clearAccount } = useAccount()
@@ -11,7 +11,7 @@ export const useFollow = function () {
   const following: Ref<boolean> = ref<boolean>(false)
 
   const isFollowing = async (userId: string): Promise<void> => {
-    const { token, data, error } = await queryApi<FollowingResource, BackendErrorsResource>(
+    const { token, data, error } = await query<FollowingResource, BackendErrorsResource>(
       `/account/following/${userId}`,
       {
         token: accountToken.value,
@@ -32,7 +32,7 @@ export const useFollow = function () {
   }
 
   const follow = async (userId: number | null): Promise<void> => {
-    const { token, error } = await mutationApi<FollowingResource, BackendErrorsResource>(
+    const { token, error } = await mutation<FollowingResource, BackendErrorsResource>(
       `/users/${userId}/follower_relationships`,
       {
         method: 'post',
@@ -52,7 +52,7 @@ export const useFollow = function () {
   }
 
   const unfollow = async (userId: number | null): Promise<void> => {
-    const { token, error } = await mutationApi<FollowingResource, BackendErrorsResource>(
+    const { token, error } = await mutation<FollowingResource, BackendErrorsResource>(
       `/users/${userId}/follower_relationships`,
       {
         method: 'delete',

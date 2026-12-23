@@ -1,7 +1,7 @@
 import type { Comment, CommentResource, CommentsResource, BackendErrorsResource } from '~/types'
 
 export const useComments = function () {
-  const { queryApi } = useApi()
+  const { query } = useApi()
 
   const { create } = useEntity<Comment, CommentResource>()
 
@@ -30,7 +30,7 @@ export const useComments = function () {
     options?: { cache?: boolean },
   ): Promise<void> => {
     // console.log(comment.frame_id);
-    const { data, error } = await queryApi<CommentsResource, BackendErrorsResource>(
+    const { data, error } = await query<CommentsResource, BackendErrorsResource>(
       `/frames/${frameId}/comments`,
       {
         cache: options?.cache ?? true,

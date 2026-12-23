@@ -13,7 +13,7 @@ const frameUse = useFrame()
 const { frame, getFrame } = frameUse
 
 const { redirectTo } = usePrevPage()
-const { current, query } = useFrameSearch()
+const { current, queryItems } = useFrameSearch()
 
 const { refItems } = useRefCookie()
 
@@ -24,7 +24,7 @@ await getFrame(`${frameId}`)
 const onPageBack = async (): Promise<void> => {
   if (!refItems.value?.from) {
     await current({ cache: false })
-    await navigateTo({ path: '/', query: query.value })
+    await navigateTo({ path: '/', query: queryItems.value })
   } else {
     await redirectTo({ current: route.path, fallback: '/' })
   }

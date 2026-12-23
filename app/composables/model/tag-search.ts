@@ -1,7 +1,7 @@
 import type { TagsResource, BackendErrorsResource, QueryApiOptions } from '~/types'
 
 export const useTagSearch = function () {
-  const { queryApi } = useApi()
+  const { query } = useApi()
 
   const { flash, clearFlash } = useFlash()
   const { backendErrorInfo } = useApiError(flash)
@@ -18,7 +18,7 @@ export const useTagSearch = function () {
       cache: false,
     }
 
-    const { token, data, error } = await queryApi<TagsResource, BackendErrorsResource>(
+    const { token, data, error } = await query<TagsResource, BackendErrorsResource>(
       '/tags/search',
       options,
     )

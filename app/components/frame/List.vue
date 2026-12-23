@@ -1,12 +1,22 @@
 <script setup lang="ts">
 const router = useRouter()
 
-const { frameQuery, query, frames, current, prev, next, prevPage, nextPage, minPage, maxPage } =
-  useFrameSearch()
+const {
+  frameQuery,
+  queryItems,
+  frames,
+  current,
+  prev,
+  next,
+  prevPage,
+  nextPage,
+  minPage,
+  maxPage,
+} = useFrameSearch()
 
 // console.log('searchFrame: start')
 await current()
-router.push({ path: '/', query: query.value })
+router.push({ path: '/', query: queryItems.value })
 
 const onPrevClick = async (): Promise<void> => {
   await prev()

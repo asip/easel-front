@@ -1,7 +1,7 @@
 import type { User, UserResource, BackendErrorsResource } from '~/types'
 
 export const useUser = function () {
-  const { queryApi } = useApi()
+  const { query } = useApi()
   const { copy } = useEntity<User, UserResource>()
 
   const { flash, clearFlash } = useFlash()
@@ -26,7 +26,7 @@ export const useUser = function () {
   })
 
   const getUser = async (id: string): Promise<void> => {
-    const { data: userAttrs, error } = await queryApi<UserResource, BackendErrorsResource>(
+    const { data: userAttrs, error } = await query<UserResource, BackendErrorsResource>(
       `/users/${id}`,
     )
 
