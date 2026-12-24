@@ -25,15 +25,15 @@ export const usePhotoSwipe = function (selector: string | undefined, options?: P
       pswpModule: () => import('photoswipe'),
     })
 
-    extensions(lightbox)
+    extendFn(lightbox)
 
     lightbox.init()
   }
 
-  let extensions: (lightbox: PhotoSwipeLightbox) => void = () => undefined
+  let extendFn: (lightbox: PhotoSwipeLightbox) => void = () => undefined
 
   const extend = (func: (lightbox: PhotoSwipeLightbox) => void): void => {
-    extensions = func
+    extendFn = func
   }
 
   const assignSize = async (): Promise<void> => {
