@@ -53,13 +53,13 @@ export const useTagify = function (
     tagify = new Tagify(el.value, options)
 
     builtInEvents()
-    extensions(tagify)
+    extendFn(tagify)
   }
 
-  let extensions: (tagify: Tagify) => void = () => undefined
+  let extendFn: (tagify: Tagify) => void = () => undefined
 
   const extend = (func: (tagify: Tagify) => void): void => {
-    extensions = func
+    extendFn = func
   }
 
   const builtInEvents = (): void => {
