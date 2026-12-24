@@ -4,6 +4,7 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - '@vesperjs/nuxt@0.19.0'
   - '@vesperjs/shared@0.19.0'
+  - '@regle-rules/i18n@0.2.4'
 overrides:
   '@vue/compiler-core': ^3.6.0-rc.20
   '@vue/compiler-dom': ^3.6.0-rc.20

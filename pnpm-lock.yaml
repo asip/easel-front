@@ -25,8 +25,8 @@ importers:
         specifier: ^1.6.0
         version: 1.6.0
       '@regle-rules/i18n':
-        specifier: 0.2.3
-        version: 0.2.3(vue@3.6.0-rc.20(typescript@6.0.3))
+        specifier: 0.2.4
+        version: 0.2.4(vue@3.6.0-rc.20(typescript@6.0.3))
       '@regle/core':
         specifier: ^1.31.0
         version: 1.31.0(vue@3.6.0-rc.20(typescript@6.0.3))
@@ -1798,8 +1798,8 @@ packages:
   '@poppinss/exception@1.2.3':
     resolution: {integrity: sha512-dCED+QRChTVatE9ibtoaxc+WkdzOSjYTKi/+uacHWIsfodVfpsueo3+DKpgU5Px8qXjgmXkSvhXvSCz3fnP9lw==}
 
-  '@regle-rules/i18n@0.2.3':
-    resolution: {integrity: sha512-K4w+J0b7B3Oh+KaaFHYVnAWbgWrHvrdTQoTGeWzU2uXJ3sJsWShfI0/Rr18VeOEPihdZnWHl+5zcYgaUdBrFvg==}
+  '@regle-rules/i18n@0.2.4':
+    resolution: {integrity: sha512-peBdkLPcc1Moe11lRfYeUBNx2BG67j1CmC9Sq+8iZpfi7UgLckZoWpuAH7QUubuvn4ClaQughr6yXxWmyKYViQ==}
 
   '@regle/core@1.31.0':
     resolution: {integrity: sha512-7IIHpTx2ZeE/BWHlLDD64S0XMLumoh0vgua92tT8B9gg+KkKj+iDbqpBLY70AqCt6WgW9Cgi8Zteno26OWjKJg==}
@@ -8044,7 +8044,7 @@ snapshots:
 
   '@poppinss/exception@1.2.3': {}
 
-  '@regle-rules/i18n@0.2.3(vue@3.6.0-rc.20(typescript@6.0.3))':
+  '@regle-rules/i18n@0.2.4(vue@3.6.0-rc.20(typescript@6.0.3))':
     dependencies:
       '@regle/core': 1.31.0(vue@3.6.0-rc.20(typescript@6.0.3))
       '@regle/rules': 1.31.0(vue@3.6.0-rc.20(typescript@6.0.3))

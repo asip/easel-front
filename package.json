@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@formkit/tempo": "^1.6.0",
-    "@regle-rules/i18n": "0.2.3",
+    "@regle-rules/i18n": "0.2.4",
     "@regle/core": "^1.31.0",
     "@regle/nuxt": "^1.31.0",
     "@regle/rules": "^1.31.0",
