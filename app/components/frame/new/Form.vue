@@ -1,7 +1,7 @@
 <script setup lang="ts">
 const route = useRoute()
 
-const { sonners } = useFlashSonner()
+const { sonners } = useSonners()
 const { redirectTo } = usePrevPage()
 const { loggedIn } = useAccount()
 const {

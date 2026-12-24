@@ -2,7 +2,7 @@
 const route = useRoute()
 const { id } = route.params
 
-const { sonners } = useFlashSonner()
+const { sonners } = useSonners()
 const { openModal } = useModal()
 const { referers } = useReferer()
 const { user, getUser } = useUser()

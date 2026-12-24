@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { Comment } from '~/types'
 
-const { sonners } = useFlashSonner()
+const { sonners } = useSonners()
 
 const commentUse = inject('commentUse') as UseCommentType
 const {

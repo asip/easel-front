@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const { sonners } = useFlashSonner()
+const { sonners } = useSonners()
 const { openModal, closeModal } = useModal()
 const { loggedIn, account, user, updatePassword, externalErrors, processing, success, flash } =
   inject('accountUse') as UseAccountType

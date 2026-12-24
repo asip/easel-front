@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-const { sonners } = useFlashSonner()
+const { sonners } = useSonners()
 const { openModal, closeModal } = useModal()
 const { tzOptions } = useTimeZone()
 const {

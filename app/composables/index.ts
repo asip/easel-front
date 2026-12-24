@@ -7,7 +7,7 @@ export {
   usePopover,
   useTiptapUtil,
   useTagify,
-  useFlashSonner,
+  useSonners,
   type TagifyOptions,
   type AutocompleteTagsType,
 } from './ui'

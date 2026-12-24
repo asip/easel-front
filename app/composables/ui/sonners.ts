@@ -2,7 +2,7 @@ import { useSonner } from './vue-sonner'
 
 import type { Flash } from '~/types'
 
-export const useFlashSonner = function (options?: { delay: number }) {
+export const useSonners = function (options?: { delay: number }) {
   const delay = options?.delay ?? 1000
 
   const { sonner } = useSonner()

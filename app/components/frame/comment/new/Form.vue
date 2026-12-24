@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { BackendErrorResource } from '~/types'
 
-const { sonners } = useFlashSonner()
+const { sonners } = useSonners()
 const { loggedIn, account } = useAccount()
 const {
   comment,

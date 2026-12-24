@@ -8,4 +8,4 @@ export { useModal } from './modal'
 export { usePopover } from './popover'
 export { useTiptapUtil } from './tiptap-util'
 
-export { useFlashSonner } from './flash-sonner'
+export { useSonners } from './sonners'

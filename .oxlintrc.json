@@ -69,7 +69,7 @@
     "useCommentTransition": "readonly",
     "UseCommentType": "readonly",
     "useDropdown": "readonly",
-    "useFlashSonner": "readonly",
+    "useSonners": "readonly",
     "useFollow": "readonly",
     "useFrame": "readonly",
     "useFrameSchemas": "readonly",
