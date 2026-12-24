@@ -19,12 +19,12 @@ export const useSonner = function () {
       },
       set(value: SonnerOptions) {
         sonnerOptions.value = value
-        setOptions(value)
+        show(value)
       },
     }
   })
 
-  const setOptions = ({ value, type, delay }: SonnerOptions): void => {
+  const show = ({ value, type, delay }: SonnerOptions): void => {
     if (value) {
       switch (type) {
         case 'notice':
