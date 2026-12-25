@@ -32,7 +32,7 @@
     "@yaireo/tagify": "^4.39.0",
     "bowser": "2.15.1",
     "glightbox": "^3.3.1",
-    "lucide-static": "^1.95.0",
+    "lucide-static": "^1.96.0",
     "photoswipe": "^5.4.4",
     "sanitize-html": "^2.19.0",
     "vue-sonner": "^2.1.0",
@@ -63,7 +63,7 @@
     "playwright-core": "^1.66.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
   "peerDependencies": {
