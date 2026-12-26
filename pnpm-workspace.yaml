@@ -6,14 +6,14 @@ minimumReleaseAgeExclude:
   - '@vesperjs/shared@0.19.0'
   - '@regle-rules/i18n@0.2.4'
 overrides:
-  '@vue/compiler-core': ^3.6.0-rc.20
-  '@vue/compiler-dom': ^3.6.0-rc.20
-  '@vue/compiler-sfc': ^3.6.0-rc.20
-  '@vue/reactivity': ^3.6.0-rc.20
-  '@vue/runtime-core': ^3.6.0-rc.20
-  '@vue/runtime-dom': ^3.6.0-rc.20
-  '@vue/shared': ^3.6.0-rc.20
-  vue: ^3.6.0-rc.20
+  '@vue/compiler-core': ^3.6.0-rc.21
+  '@vue/compiler-dom': ^3.6.0-rc.21
+  '@vue/compiler-sfc': ^3.6.0-rc.21
+  '@vue/reactivity': ^3.6.0-rc.21
+  '@vue/runtime-core': ^3.6.0-rc.21
+  '@vue/runtime-dom': ^3.6.0-rc.21
+  '@vue/shared': ^3.6.0-rc.21
+  vue: ^3.6.0-rc.21
   vue-i18n: ^11.5.3
   '@intlify/message-compiler': ^11.5.3
   '@intlify/shared': ^11.5.3
