@@ -13,9 +13,9 @@ overrides:
   '@vue/runtime-dom': ^3.6.0-rc.21
   '@vue/shared': ^3.6.0-rc.21
   vue: ^3.6.0-rc.21
-  vue-i18n: ^11.5.3
-  '@intlify/message-compiler': ^11.5.3
-  '@intlify/shared': ^11.5.3
+  vue-i18n: ^11.6.0
+  '@intlify/message-compiler': ^11.6.0
+  '@intlify/shared': ^11.6.0
 
 importers:
 
@@ -88,7 +88,7 @@ importers:
         specifier: ^3.6.0-rc.21
         version: 3.6.0-rc.21(typescript@6.0.3)
       vue-i18n:
-        specifier: ^11.5.3
+        specifier: ^11.6.0
         version: 11.6.0(vue@3.6.0-rc.21(typescript@6.0.3))
       vue-sonner:
         specifier: ^2.1.0
@@ -835,7 +835,7 @@ packages:
       petite-vue-i18n: '*'
       vite: ^6.0.0 || ^7.0.0 || ^8.0.0
       vue: ^3.6.0-rc.21
-      vue-i18n: ^11.5.3
+      vue-i18n: ^11.6.0
     peerDependenciesMeta:
       petite-vue-i18n:
         optional: true
@@ -856,10 +856,10 @@ packages:
     resolution: {integrity: sha512-calkjTCplVhaJl1pJBWNH9q8ysPkA6YHHp8uUTqCZT9la5D5aDGqbkkSVzJy2N4Kc2amjZlrTq96hRVfoiFJMA==}
     engines: {node: '>= 22'}
     peerDependencies:
-      '@intlify/shared': ^11.5.3
+      '@intlify/shared': ^11.6.0
       '@vue/compiler-dom': ^3.6.0-rc.21
       vue: ^3.6.0-rc.21
-      vue-i18n: ^11.5.3
+      vue-i18n: ^11.6.0
     peerDependenciesMeta:
       '@intlify/shared':
         optional: true
@@ -2830,7 +2830,7 @@ packages:
     resolution: {integrity: sha512-EBIW0hdH3fmbsaZVB7745IR6wa5iHbcWbSGNd0TqKXbDuMlOzQvMp4A4gs5zvTIxJ6l4orMyNA1haDRyWOthzw==}
     peerDependencies:
       vue: ^3.6.0-rc.21
-      vue-i18n: ^11.5.3
+      vue-i18n: ^11.6.0
 
   '@vesperjs/shared@0.19.0':
     resolution: {integrity: sha512-ZGEdva5htyUit3CV9vnpxz6hoO8pV6R+sz4SQ46OiYkICmjp/7Ej0Kd2mGeomKDoup2/sGBxHlvBq+plD5kycA==}

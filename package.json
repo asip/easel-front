@@ -70,6 +70,6 @@
     "@vue/reactivity": "^3.6.0-rc.21",
     "@vue/server-renderer": "^3.6.0-rc.21",
     "vue": "^3.6.0-rc.21",
-    "vue-i18n": "^11.5.3"
+    "vue-i18n": "^11.6.0"
   }
 }
