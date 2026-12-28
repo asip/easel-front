@@ -10,6 +10,12 @@ const onEditClick = (): void => {
   openModal('#edit_profile_modal')
 }
 
+const onEditEmailClick = (): void => {
+  closeModal('#profile_modal')
+  setAccount({ to: user.value })
+  openModal('#edit_email_modal')
+}
+
 const onEditPasswordClick = (): void => {
   closeModal('#profile_modal')
   setAccount({ to: user.value })
@@ -39,6 +45,11 @@ const onOutsideClick = (ev: PointerEvent): void => {
           <a href="#" @click.prevent="onEditClick">
             <i class="icon-pencil text-accent hover:text-primary" />
           </a>
+          <span v-if="account && !account.social_login">
+            <a href="#" @click.prevent="onEditEmailClick">
+              <i class="icon-at-sign text-accent hover:text-primary" />
+            </a>
+          </span>
           <span v-if="account && !account.social_login">
             <a href="#" @click.prevent="onEditPasswordClick">
               <i class="icon-key-round text-accent hover:text-primary" />

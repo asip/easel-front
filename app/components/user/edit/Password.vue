@@ -25,6 +25,7 @@ const onUpdateClick = async (): Promise<void> => {
 }
 
 const clearForm = (): void => {
+  user.value.current_password = ''
   r$.$reset()
 }
 

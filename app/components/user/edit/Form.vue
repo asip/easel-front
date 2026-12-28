@@ -97,23 +97,7 @@ defineExpose({ clearForm })
             <td>{{ $t('model.user.name') }}：</td>
             <td>{{ user.name }}</td>
           </tr>
-          <tr v-if="!user.social_login">
-            <td>
-              <label for="user_email">{{ $t('model.user.email') }}：</label>
-            </td>
-            <td>
-              <input
-                id="user_email"
-                v-model="user.email"
-                type="email"
-                placeholder=""
-                autocomplete="email"
-                class="input"
-              >
-              <DisplayMessages :messages="r$.$errors.email" />
-            </td>
-          </tr>
-          <tr v-else>
+          <tr>
             <td>{{ $t('model.user.email') }}：</td>
             <td>{{ user.email }}</td>
           </tr>

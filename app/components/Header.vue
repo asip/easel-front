@@ -118,5 +118,6 @@ const onTopPageClick = async (): Promise<void> => {
   <AccountSignupModal v-if="!loggedIn" />
   <AccountProfileModal v-if="loggedIn" />
   <AccountEditModal v-if="loggedIn" />
+  <AccountEmailEditModal v-if="loggedIn && account && !account.social_login" />
   <AccountPasswordEditModal v-if="loggedIn && account && !account.social_login" />
 </template>

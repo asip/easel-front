@@ -58,11 +58,16 @@ export const useAccountSchemas = function (user?: User) {
     time_zone: { required },
   }
 
+  const emailSchema = () => ({
+    current_password: { required },
+    email: { required, email },
+  })
+
   const passwordSchema = () => ({
     current_password: { required },
     password: { required, minLength: minLength(6), maxLength: maxLength(128) },
     password_confirmation: { sameAs: sameAs(user?.password, t('model.user.password')) },
   })
 
-  return { signupSchema, signinSchema, userSchema, profileSchema, passwordSchema }
+  return { signupSchema, signinSchema, userSchema, profileSchema, emailSchema, passwordSchema }
 }

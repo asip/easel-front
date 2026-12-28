@@ -314,6 +314,46 @@ export const useAccount = function () {
     processing.value = pending.value
   }
 
+  const updateEmail = async (): Promise<void> => {
+    processing.value = true
+    // console.log(user.image)
+
+    const formData = {
+      user: {
+        current_password: user.value.current_password,
+        email: user.value.email,
+      },
+    }
+
+    // console.log(user.value.token)
+
+    const {
+      token,
+      data: userAttrs,
+      error,
+      pending,
+    } = await mutation<UserResource, BackendErrorsResource>('/account/email/', {
+      method: 'put',
+      body: formData,
+      token: accessToken.value,
+    })
+
+    // console.log(data)
+    // console.log(errors)
+
+    clearFlash()
+    clearExternalErrors()
+
+    if (error.value) {
+      backendErrorInfo.value = error.value
+    } else if (userAttrs.value) {
+      setAccount({ from: userAttrs.value })
+      accessToken.value = token.value
+    }
+
+    processing.value = pending.value
+  }
+
   const updatePassword = async (): Promise<void> => {
     processing.value = true
     // console.log(user.image)
@@ -412,6 +452,7 @@ export const useAccount = function () {
     signup,
     authenticate,
     updateProfile,
+    updateEmail,
     updatePassword,
     login,
     loginWithGoogle,

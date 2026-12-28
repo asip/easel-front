@@ -61,6 +61,7 @@
       "delete": "Delete",
       "new": "User Registration",
       "edit": "Profile Editing",
+      "edit_email": "E-mail Editing",
       "edit_password": "Password Editing",
       "follow": "Follow",
       "unfollow": "Now following",
