@@ -54,12 +54,12 @@
     "baseline-browser-mapping": "^2.11.46",
     "daisyui": "^5.8.3",
     "eslint": "^10.17.0",
-    "eslint-plugin-oxlint": "^1.99.0",
+    "eslint-plugin-oxlint": "^1.100.0",
     "happy-dom": "^21.0.4",
     "markuplint": "^5.11.0",
     "nuxt": "^4.7.1",
-    "oxfmt": "^0.84.0",
-    "oxlint": "^1.99.0",
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0",
     "playwright-core": "^1.66.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
@@ -70,6 +70,6 @@
     "@vue/reactivity": "^3.6.0-rc.21",
     "@vue/server-renderer": "^3.6.0-rc.21",
     "vue": "^3.6.0-rc.21",
-    "vue-i18n": "^11.7.1"
+    "vue-i18n": "^11.7.2"
   }
 }
