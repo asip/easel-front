@@ -101,7 +101,8 @@ const onTopPageClick = async (): Promise<void> => {
           </a>
         </div>
         <div class="navbar-end flex gap-2 pr-5">
-          <label for="search-sidebar" class="btn btn-ghost">
+          <a href="#" @click.prevent="onTopPageClick"><i class="icon-refresh-cw" /></a>
+          <label for="search-sidebar" class="">
             <i class="icon-search" />
           </label>
         </div>
