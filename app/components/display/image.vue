@@ -26,8 +26,8 @@ const linkURL = computed<string | undefined>(() => {
 })
 
 const imgURL = computed<string | undefined>(() => {
-  if (model.value && 'file_three_url' in model.value) {
-    return `${model?.value.file_three_url}`
+  if (model.value && 'file_six_url' in model.value) {
+    return `${model?.value.file_six_url}`
   } else if (model.value && 'image_one_url' in model.value) {
     return `${model?.value.image_one_url}`
   } else {
