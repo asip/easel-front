@@ -79,8 +79,8 @@ importers:
         specifier: ^3.3.1
         version: 3.3.1
       lucide-static:
-        specifier: ^1.98.0
-        version: 1.98.0
+        specifier: ^1.97.0
+        version: 1.97.0
       photoswipe:
         specifier: ^5.4.4
         version: 5.4.4
@@ -4584,8 +4584,8 @@ packages:
   lru-cache@5.1.1:
     resolution: {integrity: sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==}
 
-  lucide-static@1.98.0:
-    resolution: {integrity: sha512-YNi1OLXN9j9iYeM/m+FjxvgR/JAij/WTh6VSvyer1ELrvx3bNG+FzeRrqzDLucpE+2k5MLRY5e14YeUK9jtvAg==}
+  lucide-static@1.97.0:
+    resolution: {integrity: sha512-7wm+LtQyc8zgtUk8aLjsEizjAj1wEwOjz1wPXkyJulrKFEcWXuvub2DvKUCyAvXqKhMCb/FEA9XST538kpDM7A==}
 
   lz-string@1.5.0:
     resolution: {integrity: sha512-h5bgJWpxJNswbU7qCrV0tIKQCaS3blPDrqKWx+QxzuzL1zGUzij9XCWLrSLsJPu5t+eWA/ycetzYAO5IOMcWAQ==}
@@ -10736,7 +10736,7 @@ snapshots:
     dependencies:
       yallist: 3.1.1
 
-  lucide-static@1.98.0: {}
+  lucide-static@1.97.0: {}
 
   lz-string@1.5.0: {}
 
